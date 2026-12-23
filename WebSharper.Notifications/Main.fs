@@ -47,7 +47,7 @@ module Definition =
                 "requireInteraction", T<bool>
                 "silent", T<bool>
                 "tag", T<string>
-                "timestamp", T<int64>
+                "timestamp", T<float>
                 "vibrate", !| T<int>
             ]
         }
@@ -70,7 +70,7 @@ module Definition =
             "icon" =? T<string>
             "image" =? T<string>
             "badge" =? T<string>
-            "timestamp" =? T<int64>
+            "timestamp" =? T<float>
             "vibrate" =? !| T<int>
             "data" =? T<obj>
             "requireInteraction" =? T<bool>
